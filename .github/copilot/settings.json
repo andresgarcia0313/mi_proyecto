@@ -1,0 +1,28 @@
+{
+    "languages": {
+        "python": {
+            "suggest": {
+                "snippets": true,
+                "functions": true,
+                "docstrings": true,
+                "comments": true
+            },
+            "doc_style": "google",
+            "doc_language": "es",
+            "naming_convention": "snake_case",
+            "type_hints": true
+        }
+    },
+    "editor": {
+        "enable_ghost_text": true,
+        "enable_tab_completions": true,
+        "tab_size": 4
+    },
+    "project": {
+        "description": "Proyecto Python con documentación en español y type hints",
+        "patterns": {
+            "tests": ["tests/**/*.py"],
+            "source": ["src/mi_proyecto/**/*.py"]
+        }
+    }
+}
